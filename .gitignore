@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Artifacts & Data (never commit large weights or datasets)
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.json
+!evals/*.json
+.DS_Store
